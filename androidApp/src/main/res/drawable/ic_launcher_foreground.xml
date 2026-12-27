@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 极简线性清单：统一线宽 6.2、圆角端点 -->
+    <path
+        android:pathData="M29,41 L35.5,47.5 L46,35.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M55,41 L81,41"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M36,52.4 a5.6,5.6 0 1,0 0,11.2 a5.6,5.6 0 1,0 0,-11.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M55,58 L81,58"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M36,69.4 a5.6,5.6 0 1,0 0,11.2 a5.6,5.6 0 1,0 0,-11.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M55,75 L74,75"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round" />
+</vector>
