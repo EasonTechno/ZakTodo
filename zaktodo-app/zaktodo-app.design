@@ -1,0 +1,95 @@
+{
+  "data": [
+    {
+      "id": "page-task-list",
+      "title": "任务列表",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782619600000,
+      "canvasData": {
+        "x": 620,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/task-list.html",
+        "interactions": [
+          {
+            "domId": "nav-add-task",
+            "targetPageId": "page-add-task",
+            "trigger": "click"
+          },
+          {
+            "domId": "task-row-1",
+            "targetPageId": "page-task-detail",
+            "trigger": "click"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-task-detail",
+      "title": "任务详情",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782619600000,
+      "canvasData": {
+        "x": 0,
+        "y": 377,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/task-detail.html",
+        "interactions": [
+          {
+            "domId": "btn-back-list",
+            "targetPageId": "page-task-list",
+            "trigger": "click"
+          },
+          {
+            "domId": "back-to-list",
+            "targetPageId": "page-task-list",
+            "trigger": "click",
+            "hidden": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-add-task",
+      "title": "新建任务",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1782619600000,
+      "canvasData": {
+        "x": 0,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/add-task.html",
+        "interactions": [
+          {
+            "domId": "btn-save-task",
+            "targetPageId": "page-task-list",
+            "trigger": "click"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "autoLayout": true,
+    "deviceType": "desktop",
+    "projectName": "ZakTodo 待办事项",
+    "designLibrary": {
+      "name": "Apple Design",
+      "id": "ASJNGJ-EFYIT0_",
+      "version": 3,
+      "scope": "built-in-global",
+      "path": "/Users/easonzhao/.trae-cn/design_libraries/Apple Design",
+      "versionSource": "metadata.json"
+    },
+    "showEdge": false
+  }
+}

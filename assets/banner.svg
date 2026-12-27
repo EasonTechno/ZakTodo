@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="ZakTodo banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B16"/>
+      <stop offset="0.55" stop-color="#0E1226"/>
+      <stop offset="1" stop-color="#120E24"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.15" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.95" cy="1.0" r="0.6">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.62" cy="0.0" r="0.5">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A5B4FC"/>
+      <stop offset="0.5" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2140" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#141830" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+  <rect width="1200" height="420" fill="url(#glowA)"/>
+  <rect width="1200" height="420" fill="url(#glowC)"/>
+  <rect width="1200" height="420" fill="url(#glowB)"/>
+
+  <g transform="translate(88 88)">
+    <rect width="76" height="76" rx="20" fill="#10152A"/>
+    <rect x="0.75" y="0.75" width="74.5" height="74.5" rx="19.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <g transform="scale(0.1484375)" fill="none" stroke="#E2E8F0" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"><rect x="120" y="160" width="52" height="52" rx="16"/><path d="M212 186 H392"/><rect x="120" y="236" width="52" height="52" rx="16"/><path d="M212 262 H392"/><rect x="120" y="312" width="52" height="52" rx="16"/><path d="M212 338 H336"/></g>
+    <g transform="scale(0.1484375)" fill="none" stroke="#22D3EE" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"><path d="M134 186 l10 10 l18 -20"/><path d="M134 262 l10 10 l18 -20"/></g>
+  </g>
+
+  <text x="190" y="115" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#A5B4FC">ZAK MATRIX · 用户级产品</text>
+  <text x="186" y="198" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="80" font-weight="800" letter-spacing="-1.5" fill="url(#brand)">ZakTodo</text>
+  <text x="190" y="242" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="16" font-weight="600" letter-spacing="5" fill="#94A3B8">TODOS, SYNCED EVERYWHERE</text>
+  <text x="190" y="288" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="24" font-weight="600" fill="#E2E8F0">跨平台待办与日历 · Android / iOS / Web + 服务端</text>
+  <text x="190" y="360" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="14" fill="#64748B">Eason Zhao · @EasonTechno</text>
+  <text x="372" y="360" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC','Segoe UI',sans-serif" font-size="14" font-weight="600" fill="#818CF8">imnzak.cn</text>
+
+  <g transform="translate(790 58)">
+    <rect width="310" height="272" rx="26" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="24" y="28" width="262" height="62" rx="16" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.45"/>
+    <circle cx="52" cy="59" r="12" fill="none" stroke="#818CF8" stroke-width="2.5"/>
+    <rect x="80" y="48" width="122" height="9" rx="4.5" fill="#E2E8F0" fill-opacity="0.85"/>
+    <rect x="80" y="66" width="76" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.65"/>
+    <rect x="24" y="104" width="262" height="62" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <circle cx="52" cy="135" r="12" fill="#22D3EE"/><path d="M46 135l4 4 8-8" fill="none" stroke="#0B1020" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="124" width="138" height="9" rx="4.5" fill="#E2E8F0" fill-opacity="0.8"/>
+    <rect x="80" y="142" width="88" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.6"/>
+    <rect x="24" y="180" width="262" height="62" rx="16" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-opacity="0.3"/>
+    <circle cx="52" cy="211" r="12" fill="#F472B6"/><path d="M46 211l4 4 8-8" fill="none" stroke="#0B1020" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="200" width="110" height="9" rx="4.5" fill="#E2E8F0" fill-opacity="0.75"/>
+    <rect x="80" y="218" width="64" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.55"/>
+  </g>
+</svg>

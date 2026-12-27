@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "ZakTodo",
+    "slug": "zaktodo",
+    "owner": "easonzhao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "zaktodo",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f8fafc"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "backgroundColor": "#f8fafc"
+    },
+    "android": {
+      "package": "com.zaktodo.app",
+      "backgroundColor": "#f8fafc",
+      "adaptiveIcon": {
+        "backgroundColor": "#f8fafc",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "50912cd8-8868-47c2-8da7-0727c9f9b75d"
+      }
+    }
+  }
+}

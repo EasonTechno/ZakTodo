@@ -1,0 +1,47 @@
+{
+  "root": {
+    "nodeId": "gen-project-shell",
+    "kind": "project-shell",
+    "pageIds": ["page-task-list", "page-task-detail", "page-add-task"],
+    "output": "partials/project-shell.html",
+    "sharedRegions": ["liquid glass background gradient", "root frame padding"],
+    "privateRegions": [],
+    "mutableSlots": ["pageTitle", "trailingAction"],
+    "status": "planned",
+    "children": [
+      {
+        "nodeId": "gen-page-task-list",
+        "kind": "page-leaf",
+        "pageIds": ["page-task-list"],
+        "output": "pages/task-list.html",
+        "sharedRegions": [],
+        "privateRegions": ["entire page body"],
+        "mutableSlots": ["pageTitle", "trailingAction"],
+        "status": "planned",
+        "children": []
+      },
+      {
+        "nodeId": "gen-page-task-detail",
+        "kind": "page-leaf",
+        "pageIds": ["page-task-detail"],
+        "output": "pages/task-detail.html",
+        "sharedRegions": [],
+        "privateRegions": ["entire page body"],
+        "mutableSlots": ["pageTitle", "trailingAction"],
+        "status": "planned",
+        "children": []
+      },
+      {
+        "nodeId": "gen-page-add-task",
+        "kind": "page-leaf",
+        "pageIds": ["page-add-task"],
+        "output": "pages/add-task.html",
+        "sharedRegions": [],
+        "privateRegions": ["entire page body"],
+        "mutableSlots": ["pageTitle", "trailingAction"],
+        "status": "planned",
+        "children": []
+      }
+    ]
+  }
+}
